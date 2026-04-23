@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/gemaortizprivados23-lgtm/gemaortizprivados23-lgtm/main/banner.png" width="95%" />
+  <img src="https://github.com/3669235-svg/3669235-svg/blob/fc8939382c52df8ed0f874f034762779d6f6f4a2/Gemini_Generated_Image_e9402ie9402ie940.png" width="95%" />
 </p>
 
 
